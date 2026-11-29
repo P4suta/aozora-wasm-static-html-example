@@ -38,11 +38,11 @@
     "aozora-wasm": "0.5.0"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@biomejs/biome": "2.6.8",
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.9",
     "@playwright/test": "1.65.1",
     "@types/bun": "1.4.5",
-    "knip": "6.46.1",
+    "knip": "6.48.0",
     "playwright-core": "1.65.1",
     "sirv-cli": "3.0.1",
     "typescript": "7.0.2"
